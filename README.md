@@ -39,8 +39,8 @@ VolunteerConnect is a mobile application built with Flutter and Firebase, design
 
 **1. Clone the repository:**
 ```bash
-git clone [https://github.com/YourUsername/YourRepoName.git](https://github.com/YourUsername/YourRepoName.git)
-cd YourRepoName
+git clone (https://github.com/kashvi-thakkar/VolunteerConnect.git)
+cd VolunteerConnect
 ````
 
 **2. Install dependencies:**
